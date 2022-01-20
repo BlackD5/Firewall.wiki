@@ -1,4 +1,6 @@
-firewall
+# firewall
+***
+
 DISCLAIMER: The following code is only for Ubuntu.
 * Features
 1. Block IP addresses
@@ -12,22 +14,16 @@ DISCLAIMER: The following code is only for Ubuntu.
 2. Fill out the rules in the JSON file as follows:
 {
 "ListOfBannedIpAddr": ["192.168.43.181", "192.168.43.182"],
-***
 
 "ListOfBannedPorts": [80, 81],
-***
 
 "ListOfBannedPrefixes": ["172."],
-***
 
 "TimeThreshold": 10,
-***
 
 "PacketThreshold": 100,
-***
 
 "BlockPingAttacks" : "True"
-***
 
 }
 
